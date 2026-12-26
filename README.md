@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="sunset.svg" width="100%" alt="Shreyash Patil">
+</p>
 
-<!--
-**itisShreyashpatil/itisShreyashpatil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shreyash 👋
 
-Here are some ideas to get you started:
+I'm an Electronics and Computer Science student at Thakur College of Engineering and Technology, Mumbai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now I'm learning **Python**, and focusing only on that.
+
+I love movies 🎬, and I enjoy building things, hackathons, sports, travelling and photography.
+
+📫 [LinkedIn](https://linkedin.com/in/patilshreyash) · [Email](mailto:shreyashpoffici@gmail.com)
