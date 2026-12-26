@@ -2,7 +2,7 @@
   <img src="sunset.svg" width="100%" alt="Shreyash Patil">
 </p>
 
-# Hi, I'm Shreyash 👋
+# Hola, I'm Shreyash 👋
 
 I'm an Electronics and Computer Science student at Thakur College of Engineering and Technology, Mumbai.
 
