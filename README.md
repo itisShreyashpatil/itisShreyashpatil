@@ -1,5 +1,5 @@
 <p align="center">
-   <img src="sunset-boat.svg" width="100%" alt="Shreyash Patil">
+     <img src="sunset-pro.svg" width="100%" alt="A man in a boat at sunset sends the message: Hi, I am Shreyash">
 </p>
 
 # Hola, I'm Shreyash 👋
