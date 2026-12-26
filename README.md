@@ -10,4 +10,12 @@ Right now I'm learning **Python**, and focusing only on that.
 
 I love movies 🎬, and I enjoy building things, hackathons, sports, travelling and photography.
 
-📫 [LinkedIn](https://linkedin.com/in/patilshreyash) · [Email](mailto:shreyashpoffici@gmail.com)
+<p align="center">
+  <a href="mailto:shreyashpoffici@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="40" alt="Email"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/gemisnew"><img src="https://img.icons8.com/ios-filled/50/888888/twitterx--v1.png" width="36" alt="X"></a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/patilshreyash"><img src="https://img.icons8.com/color/48/linkedin.png" width="40" alt="LinkedIn"></a>
+</p>
+
+<p align="center"><sub>Icons by <a href="https://icons8.com">Icons8</a></sub></p>
