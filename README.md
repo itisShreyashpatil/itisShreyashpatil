@@ -13,13 +13,8 @@ Right now I'm learning **Python**, and focusing only on that.
 I love movies 🎬, and I enjoy building things, hackathons, sports, travelling and photography.
 
 <p align="center">
-  <a href="mailto:shreyashpoffici@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="40" alt="Email"></a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/gemisnew"><img src="https://img.icons8.com/ios-filled/50/888888/twitterx--v1.png" width="36" alt="X"></a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/patilshreyash"><img src="https://img.icons8.com/color/48/linkedin.png" width="40" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.researchgate.net/profile/Shreyash-Shrishailya-Patil"><img src="https://img.icons8.com/ios-filled/50/00CCBB/researchgate.png" width="36" alt="ResearchGate"></a>
+  <a href="mailto:shreyashpoffici@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://x.com/gemisnew"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://linkedin.com/in/patilshreyash"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.researchgate.net/profile/Shreyash-Shrishailya-Patil"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
 </p>
-
-<p align="center"><sub>Icons by <a href="https://icons8.com">Icons8</a></sub></p>
